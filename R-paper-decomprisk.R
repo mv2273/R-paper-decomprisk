@@ -152,8 +152,6 @@ fig_ill
 # prostate cancer data available at: https://hbiostat.org/data/
 prostate <- haven::read_dta("prostate.dta") 
 
-source("~/mvgn/Jatko-opinnot/Artikkeli 2/fit_logit.R")
-
 head(prostate)
 
 d_prost <- prostate |> 
